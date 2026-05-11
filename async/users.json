@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ilya",
+      "surname": "Grigorov",
+      "email": "ilya@mail.ru",
+      "age": 19,
+      "hobby": "sport"
+    },
+    {
+      "id": 2,
+      "name": "Alexey",
+      "surname": "Ivanov",
+      "email": "alexey@mail.ru",
+      "age": 40,
+      "hobby": "program"
+    },
+    {
+      "id": 3,
+      "name": "Vladimir",
+      "surname": "Yakov",
+      "email": "vladimir@mail.ru",
+      "age": 35,
+      "hobby": "cook"
+    }
+  ]
+}

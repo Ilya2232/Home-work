@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="async.css">
+</head>
+
+<body>
+  <p class="loading" id="loading-js">Данные загружаются...</p>
+  <div class="button-actions">
+    <button class="action" id="delete-all-cards">Удалить все карточки</button>
+    <button class="action" id="get-all-cards">Получить все карточки</button>
+  </div>
+  <div class="users-cards-container" id="users-cards-container-js"></div>
+  <p class="error-message" id="error-message-js"></p>
+  <template id="user-card-template">
+    <div class="user-card">
+      <p class="id"></p>
+      <p class="name"></p>
+      <p class="surname"></p>
+      <p class="email"></p>
+      <p class="age"></p>
+      <p class="hobby"></p>
+      <button class="delete-specific-card" id="delete-specific-card-js">Удалить</button>
+    </div>
+  </template>
+  <script src="async.js" type="module"></script>
+</body>
+
+</html>
